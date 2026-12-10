@@ -243,7 +243,7 @@ export default async function Datenschutz({ params }: { params: Promise<{ lang: 
       </p>
       <p>
         Bei Konfigurationen ohne Konto werden kein Name, keine E-Mail-Adresse, keine IP-Adresse, keine Cookie-Kennung und kein Freigabelink
-        gespeichert; die zufällige Kennung existiert nur im Speicher deiner geöffneten Seite. Konfigurationen ohne Konto bewahren wir ohne
+        gespeichert; die zufällige Kennung deines Projekts liegt im lokalen Speicher deines Browsers (siehe unten). Konfigurationen ohne Konto bewahren wir ohne
         Personenbezug auf, um zu verstehen, was Besitzer konfigurieren und kaufen möchten, und um den Dienst zu
         verbessern – so lange, wie sie für diesen Zweck erforderlich sind. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am
         Betrieb und an der Verbesserung des Konfigurators). Ohne Konto ist ein Bezug zu deiner Person nur vorübergehend möglich: Für höchstens einen Tag enthält
@@ -253,8 +253,29 @@ export default async function Datenschutz({ params }: { params: Promise<{ lang: 
       </p>
       {/* BL-122 (PO 2026-11-06, with E46 T-277): E46BUILD's own Analytics events, and visit_from there as on this site (BL-119);
           the missing-translation sentence covers E46BUILD's api_text_missing event (T-256), approved by the PO 2026-11-07. */}
+      {/* T-403 (PO-approved 2026-12-10; e46build docs/legal/t403-datenschutz-new-flow.md @ bb33ace7): the new flow (FLOW_V4). These three
+          paragraphs replace „Ohne Konto setzt E46BUILD keine Cookies und legt nichts im lokalen Speicher deines Browsers ab“; the rest of
+          that sentence („für ein Konto siehe den folgenden Absatz“) stays where it was. Live together with the flow's production switch. */}
       <p>
-        Ohne Konto setzt E46BUILD keine Cookies und legt nichts im lokalen Speicher deines Browsers ab; für ein Konto siehe den folgenden Absatz. Zur
+        <strong>Dein Projekt in diesem Browser.</strong> „Wo kaufen“ merkt sich dein Projekt in diesem Browser: nur seine zufällige Kennung, im
+        lokalen Speicher deines Browsers, damit es sich öffnet, wenn du zurückkommst. Kein Cookie, kein Name, keine E-Mail-Adresse. Du kannst sie
+        jederzeit löschen, indem du die Websitedaten dieser Seite in deinem Browser löschst.
+      </p>
+      <p>
+        <strong>Deine E-Mail-Adresse, wenn du sie angibst.</strong> Gibst du in „Wo kaufen“ deine E-Mail-Adresse an, nutzen wir sie nur, um dir zu
+        schreiben, wenn ein Händler ein Teil hat, das du deinem Projekt hinzugefügt hast. Wir schicken zuerst eine E-Mail, um die Adresse zu
+        bestätigen; bis du den Link darin öffnest, schicken wir nichts weiter. Jede E-Mail enthält einen Link, der das mit einem Klick beendet
+        und deine Adresse löscht. Händler bekommen deine E-Mail-Adresse nie. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a
+        DSGVO), die du mit diesem Link widerrufst. Die E-Mails verschicken wir über Brevo (Abschnitt 12).
+      </p>
+      <p>
+        <strong>Was Besitzer suchen.</strong> Wir bewahren auf, welche Teile für welches Auto und in welchem Land hinzugefügt wurden (Teil × Auto ×
+        Land). Daraus sehen Händler, welche Teile Besitzer suchen. Es enthält keine E-Mail-Adresse, keinen Namen und keine IP-Adresse und bleibt
+        bestehen, wenn deine Adresse gelöscht wird. Rechtsgrundlage ist unser berechtigtes Interesse am Betrieb und an der Verbesserung des
+        Konfigurators und daran, Händler für diese Teile zu finden (Art. 6 Abs. 1 lit. f DSGVO).
+      </p>
+      <p>
+        Für ein Konto siehe den folgenden Absatz. Zur
         Reichweitenmessung nutzt auch e46.zauberlabs.de Vercel Web Analytics – ohne Cookies, zusammengefasste Seitenaufrufe und Besucherzahlen sowie
         einzelne Ereignisse, die nur die jeweils genannte Angabe enthalten –, zur Messung der Ladezeiten Vercel Speed Insights; es gilt Abschnitt 5.
         Kommst du über einen von uns gesetzten Link (Zusatz „from=…“: aus unserem Instagram-Profil, unserem Blog, unserem Projekt-PDF, Reddit,
