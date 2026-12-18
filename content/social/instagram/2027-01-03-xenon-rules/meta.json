@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-03T18:00:00+01:00",
+  "status": "draft",
+  "title": "Sun 3 Jan · Single · \"Xenon? Bring washers.\" · BLOG (BL-155)",
+  "headline": "Xenon? Bring washers.",
+  "link": "blog/e46-xenon-on-halogen",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "AI image of a silver facelifted BMW E46 Sedan from the side, on black."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| StVZO § 50 (10): gas-discharge headlamps need automatic levelling, cleaning, low beam on with high beam | blog `e46-xenon-on-halogen` (S2, official text, linked) | n/a (official text) |\n| BMW's German lists never sold xenon without washers | blog (S1, DE price lists 2002-09, 2004-09) | HIGH |\n| Xenon bulbs in halogen headlamps = significant defect (4.1.4 c, our reading) | blog (S2, Mängelkatalog via T-040) | n/a (official text, our reading) |\n\nPicture: E46BUILD Sedan post-facelift wheel stage, whole. Label FIT FACT (single slide). Not legal advice.",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
