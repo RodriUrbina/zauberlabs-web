@@ -1,0 +1,15 @@
+{
+  "publishAt": "2026-12-30T18:00:00+01:00",
+  "status": "draft",
+  "title": "Wed 30 Dec · Single · \"Winter. On steel.\" · BLOG (BL-153)",
+  "headline": "Winter. On steel.",
+  "link": "blog/e46-winter-wheels",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "AI image of a silver facelifted BMW E46 Touring from the side, on black."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| From March 2004, steel winter sets of four: 195/65 R 15 €480, 205/55 R 16 €844, 205/50 R 17 €1,040; 17-inch not for the Compact | blog `e46-winter-wheels` (S1, DE price lists) | HIGH |\n| Coupé/Convertible 16-inch set €752 from Sept 2005 | blog (S1) | HIGH |\n| The lists call it an extract; full range at the dealer | blog (S1) | HIGH |\n\nPicture: E46BUILD Touring post-facelift wheel stage, whole; the tag says it isn't on winter wheels. Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
