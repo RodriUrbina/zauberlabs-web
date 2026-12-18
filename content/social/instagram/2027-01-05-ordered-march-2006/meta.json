@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-05T18:00:00+01:00",
+  "status": "draft",
+  "title": "Tue 5 Jan · Single · \"Ordered in March 2006.\" · BLOG (BL-156)",
+  "headline": "Ordered in March 2006.",
+  "link": "blog/e46-last-price-lists",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "AI image of a silver facelifted BMW E46 Coupé from the side, on black."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| Last German E46 lists in our set: March 2006, Coupé, Convertible, M3 | blog `e46-last-price-lists` (S1) | HIGH |\n| 318Ci Coupé €28,850; 330Ci Coupé €38,200; M3 Coupé €56,900 | blog (S1, 2006-03 lists) | HIGH |\n| Standard on all six Coupé models: A/C, on-board computer, white indicators, sport leather wheel, sport suspension | blog (S1, 2006-03 Coupé list, g marks on all six columns) | HIGH |\n| Still offered: Editions, Clubsport, Light package, M3 Competition package | blog (S1) | HIGH |\n\nWording per the PO rule: \"in our set\", not \"the last E46s BMW sold\". Picture: E46BUILD Coupé post-facelift wheel stage, whole. Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
