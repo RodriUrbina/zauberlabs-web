@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-01T18:00:00+01:00",
+  "status": "draft",
+  "title": "Fri 1 Jan · Single · \"Coupé. Sport. Lightweight.\" · BLOG (BL-154)",
+  "headline": "Coupé. Sport. Lightweight.",
+  "link": "blog/e46-m3-csl",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "AI image of a silver BMW E46 M3 Coupé from the side, on black."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| CSL = Coupé, Sport, Lightweight | blog `e46-m3-csl` (S1, BMW press kit 3/2003) | HIGH |\n| 1,385 kg, ~110 kg less than the M3; carbon roof; 265 kW/360 bhp; 0–100 in 4.9 s | blog (S1) | HIGH |\n| No seat heating or navigation; radio and A/C optional | blog (S1) | HIGH |\n| Two colours: Silver Grey Metallic, Black Sapphire Metallic | blog (S1) | HIGH |\n\nPicture: E46BUILD M3 wheel stage, whole; the tag says it isn't a CSL. Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
