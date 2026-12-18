@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-09T18:00:00+01:00",
+  "status": "draft",
+  "title": "Sat 9 Jan · Single · \"Beyond the six.\" · BLOG (BL-158)",
+  "headline": "Beyond the six.",
+  "link": "blog/e46-other-factory-wheel-styles",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "AI image of a silver facelifted BMW E46 Coupé from the side, on black."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| Names and sizes: Kreuzspeiche 42, Ellipsoidstyling 46 (16\"); Sternspeiche 170, 171 (17\"); V-Speiche 72M, BMW Individual V-Speiche 152 (18\" staggered) | blog `e46-other-factory-wheel-styles` (S1, DE price lists) | HIGH |\n| Several 16-inch styles listed only for the 325 models checked, not the 330 | blog (S2, ETK mirror, 325/330 indexes only) | MEDIUM |\n\nWording per the PO rule: \"Per BMW's parts catalogue\" on social, no \"mirror\"; scoped to \"the 325 models we checked\". Picture: E46BUILD Coupé post-facelift wheel stage, whole; the tag names only the body, not the wheel. Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
