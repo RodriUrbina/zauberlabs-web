@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-07T18:00:00+01:00",
+  "status": "draft",
+  "title": "Thu 7 Jan · Single · \"Option 982. The hardtop.\" · BLOG (BL-157)",
+  "headline": "Option 982. The hardtop.",
+  "link": "blog/e46-convertible-hardtop",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "AI image of a silver facelifted BMW E46 Convertible from the side, top down, on black."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| Hardtop in body colour (982) €2,100 incl. preparation, every list we hold 2002–2006 | blog `e46-convertible-hardtop` (S1; 2003-03 tables MEDIUM) | HIGH |\n| Preparation (380) €70 | blog (S1) | HIGH |\n| Special paint for the hardtop +€270 | blog (S1, 2004–2006 lists) | HIGH |\n| Fully automatic soft top standard; black or dark blue at no charge | blog (S1, 2004–2006 lists) | HIGH |\n\nPicture: E46BUILD Convertible post-facelift wheel stage, top down, no hardtop (the tag says so), whole. Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
