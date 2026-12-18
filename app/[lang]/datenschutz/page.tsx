@@ -274,6 +274,15 @@ export default async function Datenschutz({ params }: { params: Promise<{ lang: 
         bestehen, wenn deine Adresse gelöscht wird. Rechtsgrundlage ist unser berechtigtes Interesse am Betrieb und an der Verbesserung des
         Konfigurators und daran, Händler für diese Teile zu finden (Art. 6 Abs. 1 lit. f DSGVO).
       </p>
+      {/* T-409 (PO, via the Coordinator, 2026-12-18; e46build docs/legal/t409-datenschutz-browser-language.md, agent-3/T-409-language-funnel
+          @ 6d06b1e5): the browser-language visit log. Live together with T-409's production promote. */}
+      <p>
+        <strong>Browsersprache.</strong> Für die Nutzungsstatistik speichern wir je Besuch von E46BUILD die Hauptsprache deines Browsers (nur das
+        Kürzel wie „de“, nie die ganze Liste), die angezeigte Seitensprache, wie weit du gekommen bist (Auto gewählt, ein Schritt, ein Teil
+        hinzugefügt, Wo kaufen) und wie lange die Seite sichtbar war – unter einer Zufallsnummer nur für diesen einen Besuch, die nicht in deinem
+        Browser gespeichert wird, ohne deine IP-Adresse, ohne Cookie und ohne dein Auto. Rechtsgrundlage ist unser berechtigtes Interesse, den
+        Konfigurator für Besitzer in jeder Sprache zu verbessern (Art. 6 Abs. 1 lit. f DSGVO).
+      </p>
       <p>
         Für ein Konto siehe den folgenden Absatz. Zur
         Reichweitenmessung nutzt auch e46.zauberlabs.de Vercel Web Analytics – ohne Cookies, zusammengefasste Seitenaufrufe und Besucherzahlen sowie

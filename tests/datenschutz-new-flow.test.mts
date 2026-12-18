@@ -20,3 +20,12 @@ describe("Datenschutz § 10: E46BUILD new flow (T-403, PO-approved 2026-12-10)",
     assert.ok(ds.includes("Für ein Konto siehe den folgenden Absatz. Zur Reichweitenmessung nutzt auch e46.zauberlabs.de Vercel Web Analytics"));
   });
 });
+
+describe("Datenschutz § 10: browser-language visit log (T-409)", () => {
+  test("the PO's paragraph, word for word, right after „Was Besitzer suchen.“", () => {
+    const p = "<strong>Browsersprache.</strong> Für die Nutzungsstatistik speichern wir je Besuch von E46BUILD die Hauptsprache deines Browsers (nur das Kürzel wie „de“, nie die ganze Liste), die angezeigte Seitensprache, wie weit du gekommen bist (Auto gewählt, ein Schritt, ein Teil hinzugefügt, Wo kaufen) und wie lange die Seite sichtbar war – unter einer Zufallsnummer nur für diesen einen Besuch, die nicht in deinem Browser gespeichert wird, ohne deine IP-Adresse, ohne Cookie und ohne dein Auto. Rechtsgrundlage ist unser berechtigtes Interesse, den Konfigurator für Besitzer in jeder Sprache zu verbessern (Art. 6 Abs. 1 lit. f DSGVO).";
+    assert.ok(ds.includes(p));
+    assert.ok(ds.indexOf("<strong>Was Besitzer suchen.</strong>") < ds.indexOf("<strong>Browsersprache.</strong>"));
+  });
+});
+
