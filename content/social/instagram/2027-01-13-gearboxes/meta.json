@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-13T18:00:00+01:00",
+  "status": "draft",
+  "title": "Wed 13 Jan · Single · \"Manual, Steptronic, SMG.\" · BLOG (BL-160)",
+  "headline": "Manual, Steptronic, SMG.",
+  "link": "blog/e46-gearboxes",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "A dark slide listing the BMW E46 gearboxes with BMW's German names: Schaltgetriebe, 5 or 6 speeds, standard; 205 Automatic-Getriebe, 5-speed with Steptronic; 206 SMG, 325 and 330 models only; 793 SMG II, M3 only."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| Manual standard on every model; 5-speed on every 3 Series model in the 2002-09 lists; 6-speed on the 330s, the 320/330 diesels and the 325ti by 2004-03 | blog `e46-gearboxes` (S1, DE price lists) | HIGH |\n| Automatic: option 205, 5-speed with Steptronic, offered on almost every model; Coupé lists 2005-09 and 2006-03 mark it for petrol models only | blog (S1) | HIGH |\n| SMG: option 206, only for the 325 and 330 models | blog (S1) | HIGH |\n| SMG II: option 793, M3 lists only | blog (S1) | HIGH |\n\nWording per the PO rules: scoped to \"the BMW German price lists we hold\"; no causal claim. Picture: none, a type-only slide (no car, so no tag needed); the first row has a dash, not a code, since the manual has no option code. Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
