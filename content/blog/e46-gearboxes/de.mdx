@@ -28,9 +28,15 @@ sources:
     path: "e46/docs/preisliste_e46/ (read with pdftotext)"
     confidence: HIGH
     note: "HIGH für das, was jede genannte Liste angibt, nur Deutschland. Die Verfügbarkeit je Modell ist aus den Optionsspalten jeder Liste gelesen. Die kombinierte Tabelle vom März 2003 und die Scans von 1998 und 2000 werden nicht genutzt."
+  - id: S2
+    title: "BMW-Pressemappe „BMW M3 CSL“, 3/2003 (Kurzfassung, Langfassung und technische Daten), wie auf BMWs US-Presseseite veröffentlicht (web: https://press.bmwgroup.com/usa/article/attachment/T0022168EN_US/41493)"
+    type: BMW-Dokument (Pressemappe)
+    path: "t188-m3-wheels/raw/bmwpress-us-T0022168EN_US-att.html.gz (PDF after a one-line fetch header)"
+    confidence: HIGH
+    note: "Nur für das serienmäßige SMG des CSL genutzt, wie in unserem CSL-Artikel."
 ---
 
-Jeder E46 verließ das Werk mit einer von drei Getriebearten: einem Schaltgetriebe, der Steptronic-Automatik oder, bei manchen Modellen, BMWs sequenziellem manuellem Getriebe, dem SMG. Welches ein bestimmtes Auto haben konnte, hing von Modell und Jahr ab. Hier steht, was BMWs deutsche Preislisten anbieten, Liste für Liste, und zu welchem Preis. [S1, HIGH] Diesel erscheinen nur so, wie die Listen sie zeigen.
+BMWs deutsche Preislisten bieten für den E46 drei Getriebearten an: ein Schaltgetriebe, die Steptronic-Automatik oder, bei manchen Modellen, BMWs sequenzielles manuelles Getriebe, das SMG. Welches ein bestimmtes Auto haben konnte, hing von Modell und Jahr ab. Hier steht, was sie anbieten, Liste für Liste, und zu welchem Preis. [S1, HIGH] Diesel erscheinen nur so, wie die Listen sie zeigen.
 
 ## Wie die Listen sie nennen
 
@@ -65,8 +71,8 @@ Aus BMWs deutschen Preislisten. [S1, HIGH] „Vierzylinder“ und „Sechszylind
 
 Drei Hinweise in den Listen sind für Diesel-Käufer wichtig:
 - **Die kleinsten Diesel gab es nicht immer damit.** Die Limousinen- und Touring-Listen vom September 2002 kreuzen die Automatik für den 318d nicht an, die Listen vom März 2003 weder für den 318d noch für den 318td des Compact, und die Compact-Listen von 2004 lassen den 318td aus. Die Limousinen-Liste vom Mai 2002 und die Limousinen- und Touring-Listen von 2004 bieten sie beim 318d an. [S1, HIGH]
-- **Die Diesel von Coupé und Cabrio verloren die Automatik.** Die Cabrio-Listen führen 320Cd und 330Cd ab März 2005, ohne Automatik; die Coupé-Listen kreuzen sie bis März 2005 für beide Diesel an, im September 2005 und März 2006 für keinen. [S1, HIGH] Warum, ist nicht geklärt.
-- **Diesel-Automatik war EU3 eingestuft.** Die Listen von März 2004 bis März 2005 vermerken, dass Dieselmodelle mit Automatik nach EU3 eingestuft sind. [S1, HIGH]
+- **Die Coupé-Diesel verloren die Automatik, die Cabrio-Diesel hatten sie nie.** Die Coupé-Listen kreuzen sie bis März 2005 für beide Diesel an, ab September 2005 für keinen. 320Cd und 330Cd des Cabrios erscheinen im März 2005 ohne sie. [S1, HIGH] Warum, ist nicht geklärt.
+- **Diesel-Automatik war EU3 eingestuft.** Die Limousinen-, Touring- und Coupé-Listen von März 2004 bis März 2005 vermerken, dass Dieselmodelle mit Automatik nach EU3 eingestuft sind; die Compact-Listen von 2004 sagen dasselbe über den 320td. [S1, HIGH]
 
 ## Das SMG, Option 206
 
@@ -88,21 +94,20 @@ Aus BMWs deutschen Preislisten. [S1, HIGH] „Die letzte Liste“ ist September 
 - **Serie:** ein 6-Gang-Schaltgetriebe, in jeder M3-Liste. [S1, HIGH]
 - **Option 793, SMG II:** 3.100 € im September 2002, 3.200 € von März 2003 bis März 2006, angekreuzt für M3 Coupé und M3 Cabrio. [S1, HIGH]
 - **Keine Automatik:** Keine M3-Liste bietet Option 205 an. [S1, HIGH]
-- Der M3 CSL hatte das SMG serienmäßig; siehe [Der M3 CSL](/de/blog/e46-m3-csl).
+- Der M3 CSL hatte das SMG serienmäßig, laut BMWs CSL-Pressemappe, wie in [Der M3 CSL](/de/blog/e46-m3-csl) beschrieben. [S2, HIGH]
 
 ## Vor dem Kauf
 
 - **Die Ausstattungsliste ab Werk entscheidet:** 205 für die Automatik, 206 für das SMG, 793 für das SMG II des M3. Mehr Codes stehen in [E46-Ausstattungscodes entschlüsselt](/de/blog/e46-option-codes).
 - **Ein 330 von 2002 ist nicht unbedingt ein Sechsgänger.** Die Listen vom September 2002 geben jedem 3er-Modell ein 5-Gang-Getriebe. [S1, HIGH]
-- **Schaltwippen gehören zum SMG.** Kauf kein Wippen-Lenkrad für ein Auto ohne SMG; siehe [Your E46 steering wheel is an airbag](/de/blog/e46-steering-wheel-swaps) (auf Englisch).
 
 [Fang in E46BUILD mit deinem Auto an: Es zeigt, welche Teile passen →](https://e46.zauberlabs.de/?from=blog)
 
 ## Hinweise zur Quellenlage
 
-**Belastbarkeit.** Jedes Getriebe, jeder Preis und jedes Modell stammt aus BMWs deutschen Preislisten in unserem Bestand (HIGH für das, was jede Liste angibt, nur Deutschland). Für welches Modell ein Preis gilt, ist aus den Optionsspalten jeder Liste oder ihren „nur für“-Hinweisen gelesen. Die Preislisten sind private Kopien, nur für Fakten genutzt.
+**Belastbarkeit.** Jedes Getriebe, jeder Preis und jedes Modell stammt aus BMWs deutschen Preislisten in unserem Bestand (HIGH für das, was jede Liste angibt, nur Deutschland); nur das serienmäßige SMG des CSL stammt aus BMWs CSL-Pressemappe (HIGH). Für welches Modell ein Preis gilt, ist aus den Optionsspalten jeder Liste oder ihren „nur für“-Hinweisen gelesen. Die Preislisten sind private Kopien, nur für Fakten genutzt.
 
-**Nicht geklärt.** Wann das 6-Gang-Schaltgetriebe bei den 330ern, den Dieseln und dem 325ti das 5-Gang-Getriebe ablöste, zwischen September 2002 und März 2004. Warum die Diesel von Coupé und Cabrio die Automatik verloren. Welche Getriebetypen und Hersteller BMW nutzte: Unsere Recherche hat dazu keine Katalogseiten. Die Getriebeoptionen der Allradmodelle über den SMG-Hinweis hinaus.
+**Nicht geklärt.** Wann das 6-Gang-Schaltgetriebe bei den 330ern, den Dieseln und dem 325ti das 5-Gang-Getriebe ablöste, zwischen September 2002 und März 2004. Warum die Coupé-Diesel die Automatik verloren und die Cabrio-Diesel sie nie hatten. Welche Getriebetypen und Hersteller BMW nutzte: Unsere Recherche hat dazu keine Katalogseiten. Die Getriebeoptionen der Allradmodelle über den SMG-Hinweis hinaus.
 
 ## Wie es weitergeht
 
