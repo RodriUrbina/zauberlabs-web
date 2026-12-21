@@ -29,3 +29,9 @@ describe("Datenschutz § 10: browser-language visit log (T-409)", () => {
   });
 });
 
+describe("Datenschutz § 10: E46BUILD's screen event (T-415)", () => {
+  test("one sentence in the E46BUILD analytics paragraph, before „Darüber hinaus setzt E46BUILD …“", () => {
+    assert.ok(ds.includes("übermitteln wir ein Ereignis nur mit diesem englischen Text. Einmal je Besuch übermitteln wir außerdem wie in Abschnitt 5 ein Ereignis, das nur die Breitenklasse deines Bildschirms (z. B. Smartphone, Tablet oder Desktop) und seine Pixeldichte (1, 2 oder 3 und mehr) enthält, ohne genaue Maße; auch dafür wird in deinem Browser nichts gespeichert. Darüber hinaus setzt E46BUILD keine Tracking- oder Analyse-Tools ein."));
+  });
+});
+
