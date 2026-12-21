@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import SiteAnalytics from "@/components/SiteAnalytics";
 import ConfiguratorClickTracker from "@/components/ConfiguratorClickTracker";
 import VisitFromTracker from "@/components/VisitFromTracker";
+import ScreenTracker from "@/components/ScreenTracker";
 import { dictionaries, isLocale, LOCALES, type Locale } from "@/lib/i18n";
 import { SITE_OG_IMAGE } from "@/lib/blog-og";
 import "../globals.css";
@@ -72,6 +73,8 @@ export default async function RootLayout({ children, params }: { children: React
         <ConfiguratorClickTracker />
         {/* BL-119: "visit_from" { from: "instagram", page } once per landing from our Instagram profile (?from=instagram). */}
         <VisitFromTracker />
+        {/* T-415: "screen" { band, dpr } once per visit (screen width band and pixel density only). */}
+        <ScreenTracker />
       </body>
     </html>
   );
