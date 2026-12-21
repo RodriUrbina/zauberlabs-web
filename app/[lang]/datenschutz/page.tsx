@@ -22,7 +22,7 @@ export const metadata = { title: "Datenschutz — zauberlabs", robots: { index: 
  * BL-050: one Vercel Web Analytics custom event, "configurator_click" with only { configurator }, described in Abschnitt 5;
  * BL-116: plus { from, place }, the page and the spot on it where the link was clicked.
  * BL-119: "visit_from" { from: "instagram", page } on the first page load from our Instagram links (lib/visit-from.ts); no storage.
- * T-415 (DRAFT wording for the PO, 2026-12-21): "screen" { band, dpr } once per visit (lib/screen-band.ts); no storage.
+ * T-415 (PO 2026-12-21): "screen" { band, dpr } once per visit (lib/screen-band.ts); no storage.
  * BL-128 (PO-approved 2026-11-10): from= also pdf, reddit, email, whatsapp; §5 names all five sources, and since E46 T-285
  * (E46BUILD counts the same five) §10 too.
  * BL-097: three shop events (lib/shop-analytics.ts), described right after it: shop_add_to_cart { design, lang },
