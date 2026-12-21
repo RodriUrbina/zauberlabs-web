@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-21T18:00:00+01:00",
+  "status": "draft",
+  "title": "Thu 21 Jan · Single · \"M3 extras.\" · BLOG (BL-164)",
+  "headline": "M3 extras.",
+  "link": "blog/e46-m3-options",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "AI image of a silver BMW E46 M3 Coupé from the side, on black."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| SMG II (793) €3,200, 19-inch Doppelspeiche 67 forged (792) €1,600, hardtop (982) €2,100, March 2003 to March 2006 | blog `e46-m3-options` (S1, DE M3 price lists) | HIGH |\n| Sunroof, M rear spoiler, Competition package (from 2005-03) marked for the M3 Coupé only; seat heating standard on the M3 Convertible | blog (S1, model columns) | HIGH |\n\nWording per the PO rules: scoped to \"the BMW German M3 price lists we hold\"; no causal claim. Picture: E46BUILD M3 wheel stage, whole; the tag says it doesn't show these options. Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
