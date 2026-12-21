@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-15T18:00:00+01:00",
+  "status": "draft",
+  "title": "Fri 15 Jan · Single · \"The small options.\" · BLOG (BL-161)",
+  "headline": "The small options.",
+  "link": "blog/e46-small-options",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "A dark slide listing four BMW E46 options with their codes and March 2004 prices: 508 Park Distance Control, rear only, €400; 302 Alarmanlage, €430; 251 Reifen-Pannen-Anzeige, €220; 261 Seitenairbag für Fondpassagiere, €320, an option in every list we hold."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| PDC (508) €400 in the 2004-03 lists, rear acoustic warning only | blog `e46-small-options` (S1, DE price lists) | HIGH |\n| Alarm (302) €430; RPA (251) €220; rear side airbags (261) €320, an option in every list we hold | blog (S1) | HIGH |\n| Coupé/Convertible M and facelift rears, Touring M rear, Compact M rear (and M3) come in a PDC version | blog (S2, ETK mirror via the bumper article) | MEDIUM |\n\nWording per the PO rules: scoped to \"the BMW German price lists we hold\"; \"per BMW's parts catalogue\" on social, no \"mirror\"; no causal claim. The caption names only the M rears for the Coupé, Convertible, Touring and Compact (the facelift Coupé/Convertible rear also splits, left out for brevity). Picture: none, a type-only slide (no car, so no tag needed). Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
