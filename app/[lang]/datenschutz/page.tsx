@@ -22,6 +22,7 @@ export const metadata = { title: "Datenschutz — zauberlabs", robots: { index: 
  * BL-050: one Vercel Web Analytics custom event, "configurator_click" with only { configurator }, described in Abschnitt 5;
  * BL-116: plus { from, place }, the page and the spot on it where the link was clicked.
  * BL-119: "visit_from" { from: "instagram", page } on the first page load from our Instagram links (lib/visit-from.ts); no storage.
+ * T-415 (PO 2026-12-21): "screen" { band, dpr } once per visit (lib/screen-band.ts); no storage.
  * T-415 (PO 2026-12-21), § 10: E46BUILD sends the same "screen" { band, dpr } event once per visit (e46build agent-3/T-415-screen-event); no storage.
  * BL-128 (PO-approved 2026-11-10): from= also pdf, reddit, email, whatsapp; §5 names all five sources, and since E46 T-285
  * (E46BUILD counts the same five) §10 too.
@@ -116,7 +117,9 @@ export default async function Datenschutz({ params }: { params: Promise<{ lang: 
         (erkennbar am Zusatz „from=…“ in der Adresse: aus unserem Instagram-Profil, unserem Projekt-PDF, Reddit, einer E-Mail oder WhatsApp),
         übermitteln wir beim Laden der ersten Seite ein Ereignis an Vercel Web
         Analytics, das nur diese Herkunft und die aufgerufene Seite (ohne Parameter) enthält, zusammen mit denselben Angaben wie bei einem
-        Seitenaufruf; in deinem Browser wird dafür nichts gespeichert.
+        Seitenaufruf; in deinem Browser wird dafür nichts gespeichert. Einmal je Besuch übermitteln wir außerdem ein Ereignis, das nur die
+        Breitenklasse deines Bildschirms (z. B. Smartphone, Tablet oder Desktop) und seine Pixeldichte (1, 2 oder 3 und mehr) enthält, ohne
+        genaue Maße, zusammen mit denselben Angaben wie bei einem Seitenaufruf; auch dafür wird in deinem Browser nichts gespeichert.
         Ebenso zählen wir im Fan-Shop, wie oft ein Sticker in den Warenkorb gelegt, die Zahlung begonnen und eine Bestellung abgeschlossen
         wird: Dabei werden Ereignisse an Vercel Web Analytics übermittelt, die nur das Motiv, die Anzahl der Sticker, eine Preisspanne und die
         Sprache der Seite enthalten, zusammen mit denselben Angaben wie bei einem Seitenaufruf; personenbezogene Daten sowie Bestell- oder
