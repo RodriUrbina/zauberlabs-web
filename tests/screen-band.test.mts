@@ -28,6 +28,6 @@ describe("screen event (T-415)", () => {
   });
   test("Datenschutz § 5 names it, next to the other events", () => {
     const ds = read("app", "[lang]", "datenschutz", "page.tsx").replace(/\s+/g, " ");
-    assert.ok(ds.includes("Einmal je Besuch übermitteln wir außerdem ein Ereignis nur mit der Breitenklasse deines Bildschirms (z. B. Smartphone, Tablet oder Desktop) und seiner Pixeldichte (1, 2 oder 3 und mehr), ohne genaue Maße und ohne personenbezogene Daten; auch dafür wird in deinem Browser nichts gespeichert."));
+    assert.ok(ds.includes("Einmal je Besuch übermitteln wir außerdem ein Ereignis, das nur die Breitenklasse deines Bildschirms (z. B. Smartphone, Tablet oder Desktop) und seine Pixeldichte (1, 2 oder 3 und mehr) enthält, ohne genaue Maße, zusammen mit denselben Angaben wie bei einem Seitenaufruf; auch dafür wird in deinem Browser nichts gespeichert."));
   });
 });
