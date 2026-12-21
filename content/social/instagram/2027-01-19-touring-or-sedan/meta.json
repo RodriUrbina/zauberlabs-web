@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-19T18:00:00+01:00",
+  "status": "draft",
+  "title": "Tue 19 Jan · Single · \"Touring or Sedan.\" · BLOG (BL-163)",
+  "headline": "Touring or Sedan.",
+  "link": "blog/e46-touring-vs-sedan-options",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "AI image of a silver facelifted BMW E46 Touring with roof rails, from the side, on black."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| Roof rails (386) €220, Touring only, every Touring list 2002-09 to 2005-03 | blog `e46-touring-vs-sedan-options` (S1, DE price lists) | HIGH |\n| Touring standard: asymmetrically split through-loading, separately opening rear window, rear wiper (2002-09 and 2004-09 lists) | blog (S1) | HIGH |\n| Sedan-only options: through-loading with ski bag (465), electric rear-window sunblind (415) | blog (S1) | HIGH |\n\nWording per the PO rules: scoped to \"the BMW German price lists we hold\"; no causal claim. Picture: E46BUILD Touring post-facelift wheel stage, whole, with roof rails (the tag says so). Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
