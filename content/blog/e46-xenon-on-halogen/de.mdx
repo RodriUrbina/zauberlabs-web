@@ -1,0 +1,103 @@
+---
+# BL-155 — Writer draft, German. Same slug and sources as en.mdx. An explainer, not legal advice. No seller named.
+title: "Xenon am Halogen-E46: was die deutschen Regeln verlangen"
+description: "BMW verkaufte Xenon nur mit Scheinwerfer-Waschanlage, und die deutschen Regeln verlangen mehr als Lampen: was die StVZO für Xenon fordert und was die HU prüft."
+date: 2026-12-18
+updated: 2027-01-03
+publishAt: "2027-01-03"
+lang: de
+slug: e46-xenon-on-halogen
+card: BL-155
+author: "zauberlabs"
+tags:
+  - E46
+  - headlights
+  - Germany
+configurator: E46
+cta:
+  label: "E46BUILD öffnen"
+  href: "https://e46.zauberlabs.de"
+hero:
+  src: null # kein Hero: wir haben kein korrektes Bild eines E46-Xenonscheinwerfers mit Waschanlage
+  alt: "Ein BMW E46 mit Xenonscheinwerfern"
+  placeholder: "Kein Hero geplant. Falls eins dazukommt: unser eigenes Foto eines E46 mit Werks-Xenon und Scheinwerfer-Waschanlage; kein Text auf dem Auto."
+evidenceRoot: "e46build master docs/research/"
+sources:
+  - id: S1
+    title: "BMW-Preislisten Deutschland für den E46, 2002-09 und 2004-09: Xenon (522), Scheinwerfer-Waschanlage (502) und worin sie enthalten sind"
+    type: BMW-Dokument (Preislisten), vom PO bereitgestellt; privat, nur Fakten, nicht zitiert
+    path: "e46/docs/preisliste_e46/ (read with pdftotext)"
+    confidence: HIGH
+    note: "HIGH für das, was jede genannte Liste angibt, nur Deutschland."
+  - id: S2
+    title: "Amtliche Texte: StVZO § 50 Abs. 10 auf gesetze-im-internet.de, gelesen am 18. Dez. 2026; der Mängelkatalog der HU-Richtlinie (Verkehrsblatt 2019 S. 871), Punkte 4.1.4 bis 4.1.6, wie unsere Recherche ihn gelesen hat"
+    type: amtlicher Text
+    path: "web: https://www.gesetze-im-internet.de/stvzo_2012/__50.html; t040-steering-wheel-inspection/raw/hurl-mangelkatalog-rows.json"
+    confidence: n/a
+    note: "Amtliche Texte sind selbst die Quelle und tragen keine Bewertung (PO-Regel, 24. Nov. 2026). Den Mängelkatalog haben wir in einem kostenpflichtigen Spiegel gelesen, darum ohne Link. Keine Rechtsberatung."
+  - id: S3
+    title: "BMWs Teilekatalog (ETK), gelesen auf einem Spiegel: ein „Retrofit kit bi-xenon headlight“, 63120302326, geführt für Varianten von Coupé und Cabrio (T-032)"
+    type: ETK-Spiegel (ein Spiegel)
+    path: "t032-evidence/T-032-findings.md (row on 63120302326)"
+    confidence: MEDIUM
+    note: "MEDIUM: ein Spiegel. Was der Satz enthält und was er sonst braucht, steht nicht in unseren Belegen."
+---
+
+Xenonscheinwerfer gehören zu den begehrtesten Nachrüstungen für einen Halogen-E46, und zu den am leichtesten falsch gemachten. Das Licht selbst ist der kleinere Teil. Die deutschen Regeln verlangen Ausstattung drumherum, und BMWs deutsche Preislisten bieten Xenon nie ohne sie an. Das ist eine Erklärung, wie wir die Regeln lesen; keine Rechtsberatung. Welchen Scheinwerfer dein E46 heute hat, steht in [So erkennst du, welchen E46-Scheinwerfer du hast](/de/blog/e46-headlight-technology-spot-yours).
+
+## Was BMW verkaufte
+
+BMWs deutsche Preislisten bieten Xenon nie allein an. [S1, HIGH]
+- **September 2002, Limousine:** Bi-Xenon für Abblend- und Fernlicht, Option 522, für 750 €. Die Scheinwerfer-Waschanlage, Option 502, kostet einzeln 250 €, und die Liste sagt, sie ist im Umfang von Xenon oder dem Top Comfort Paket enthalten.
+- **September 2004, Limousine:** Xenon (522) für 790 €. Die Waschanlage (502) einzeln für 260 €, enthalten bei Xenon und der Edition Exclusive.
+
+In diesen deutschen Listen kommt Xenon also immer mit Scheinwerfer-Waschanlage. [S1, HIGH] Bei Coupé und Cabrio brachte das Kurvenlicht weitere Bedingungen; siehe [Das Lichttechnik Paket](/de/blog/e46-light-package-adaptive-headlights).
+
+## Was die deutschen Regeln verlangen
+
+Die Straßenverkehrs-Zulassungs-Ordnung, [StVZO, § 50 Abs. 10](https://www.gesetze-im-internet.de/stvzo_2012/__50.html), sagt: Kraftfahrzeuge mit Scheinwerfern für Fern- und Abblendlicht, die mit Gasentladungslampen ausgestattet sind, und das sind Xenonlampen, müssen haben: [S2]
+1. **eine automatische Leuchtweiteregelung**;
+2. **eine Scheinwerferreinigungsanlage**;
+3. **ein System, das das Abblendlicht auch bei Fernlicht eingeschaltet hält.**
+
+So wie wir es lesen, bündeln BMWs Listen deshalb die Waschanlage mit Xenon: Ein Auto mit Xenon muss sie haben.
+
+Auch die UN-ECE-Regelung zur Beleuchtung, R48, behandelt Leuchtweite und Reinigung bei leistungsstarken Scheinwerfern. Ihren Text konnten wir für diesen Artikel nicht lesen: Die Seite der UNECE verweigert automatisches Lesen. Wir stützen uns darum auf die deutsche Verordnung, die bei der HU gilt.
+
+## Was die HU prüft
+
+Der Mängelkatalog der HU-Richtlinie hat, wie unsere Recherche ihn gelesen hat, Zeilen, die direkt zu einem Xenon-Umbau passen: [S2]
+- **4.1.4 c:** Lichtquelle und Scheinwerfer **nicht kompatibel**: ein erheblicher Mangel. So wie wir es lesen, sind Xenonlampen in Scheinwerfern für Halogen genau dieser Fall.
+- **4.1.4 a:** Scheinwerfer, Lichtfarbe oder Genehmigungszeichen **nicht vorschriftsmäßig**: ein erheblicher Mangel.
+- **4.1.5:** Leuchtweiteneinstellung, **falls vorgeschrieben**, funktioniert nicht: ein erheblicher Mangel.
+- **4.1.6:** die Scheinwerferreinigungsanlage, **falls vorgeschrieben**, funktioniert nicht oder ist mangelhaft befestigt: ein geringer oder erheblicher Mangel, und die Zeile nennt Gasentladungsscheinwerfer.
+
+Ein erheblicher Mangel heißt: keine neue Prüfplakette, bis er behoben ist.
+
+## Was ein richtiger Umbau umfasst
+
+Zusammengenommen braucht ein Halogen-E46, der Xenon so bekommen soll, wie die Regeln es verlangen, mehr als Scheinwerfer:
+- **Xenonscheinwerfer**, die für Xenon gemacht sind, keine Xenonlampen in Halogen-Einheiten;
+- **eine automatische Leuchtweiteregelung**, denn die Regel verlangt automatisch, nicht manuell;
+- **eine Scheinwerfer-Waschanlage**, die Düsen und das System dahinter;
+- **eine Schaltung, die das Abblendlicht bei Fernlicht an lässt**, wie es der dritte Punkt der Regel verlangt.
+
+BMWs Katalog, wie wir ihn auf einem Spiegel gelesen haben, führt einen „Retrofit kit bi-xenon headlight“, Nummer 63120302326, für Varianten von Coupé und Cabrio. [S3, MEDIUM] Was er enthält und was er sonst braucht, steht nicht in unseren Belegen; ein BMW-Händler kann es sagen.
+
+## Die einfacheren Wege
+
+- **Ein Auto, das schon Xenon hat:** Prüf, ob Waschanlage und Leuchtweiteregelung funktionieren. Das sind die HU-Zeilen oben.
+- **Gebraucht kaufen:** In BMWs deutschen Listen kam Xenon immer mit Scheinwerfer-Waschanlage, ein Auto ohne Waschanlage hat also kaum Werks-Xenon. Umgekehrt gilt das nicht: Die Waschanlage gab es auch einzeln und im Top Comfort Paket. [S1, HIGH]
+- **Bei Halogen bleiben:** Welche Scheinwerfer-Einheit an dein Auto passt, steht in [Two dates decide every E46 headlight](/de/blog/e46-headlight-changeovers) (auf Englisch).
+
+[Sieh in E46BUILD, welche Scheinwerfer an deinen E46 passen →](https://e46.zauberlabs.de/?section=headlights&from=blog)
+
+## Hinweise zur Quellenlage
+
+**Belastbarkeit.** Was BMW verkaufte, stammt aus seinen deutschen Preislisten (HIGH, nur Deutschland). Die Regeln sind die amtlichen Texte selbst: StVZO § 50 Abs. 10, verlinkt und gelesen am 18. Dezember 2026, und der Mängelkatalog der HU, wie unsere Recherche ihn in einem kostenpflichtigen Spiegel gelesen hat (amtliche Texte, ohne Bewertung). Der Nachrüstsatz stammt aus einem Spiegel von BMWs Teilekatalog (MEDIUM). Das erklärt, wie wir diese Texte lesen; es ist keine Rechtsberatung, und bei der HU entscheidet der Prüfer.
+
+**Nicht geklärt.** Der genaue Wortlaut der UN-ECE R48 zu Leuchtweite und Reinigung: Wir konnten ihn nicht lesen. Was BMWs Nachrüstsatz enthält. Ob ein bestimmter Nachrüst-Xenonscheinwerfer für den E46 genehmigt ist. Regeln außerhalb Deutschlands.
+
+## Wie es weitergeht
+
+Unser E46-Konfigurator ist online: Er zeigt, welche Scheinwerfer an dein Auto passen, und verlinkt Verkäufer, wo wir einen gefunden haben.

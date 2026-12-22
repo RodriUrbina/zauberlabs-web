@@ -1,0 +1,103 @@
+---
+# BL-155 — Writer draft, English. PO 18 Dec 2026 (via the Coordinator). An explainer, not legal advice. No seller named.
+title: "Xenon on a halogen E46: what German rules ask for"
+description: "BMW sold xenon only with headlight washers, and German rules ask for more than bulbs: what the StVZO requires for xenon headlights, and what the HU checks."
+date: 2026-12-18
+updated: 2027-01-03
+publishAt: "2027-01-03"
+lang: en
+slug: e46-xenon-on-halogen
+card: BL-155
+author: "zauberlabs"
+tags:
+  - E46
+  - headlights
+  - Germany
+configurator: E46
+cta:
+  label: "Open E46BUILD"
+  href: "https://e46.zauberlabs.de"
+hero:
+  src: null # no hero: we have no correct picture of an E46 xenon headlight with its washers
+  alt: "A BMW E46 with xenon headlights"
+  placeholder: "No hero planned. If one is added: our own photo of an E46 with factory xenon and its headlight washers; no text on the car."
+evidenceRoot: "e46build master docs/research/"
+sources:
+  - id: S1
+    title: "BMW Germany price lists for the E46, 2002-09 and 2004-09: xenon (522), headlight washers (502) and what includes them"
+    type: BMW-authored (price lists), PO-supplied; private, facts only, not quoted
+    path: "e46/docs/preisliste_e46/ (read with pdftotext)"
+    confidence: HIGH
+    note: "HIGH for what each named list states, Germany only."
+  - id: S2
+    title: "Official texts: StVZO § 50 (10) on gesetze-im-internet.de, read on 18 Dec 2026; the HU guideline's defect list (Mängelkatalog, Verkehrsblatt 2019 p. 871), items 4.1.4 to 4.1.6, as read by our research"
+    type: official text
+    path: "web: https://www.gesetze-im-internet.de/stvzo_2012/__50.html; t040-steering-wheel-inspection/raw/hurl-mangelkatalog-rows.json"
+    confidence: n/a
+    note: "Official texts are the source itself and carry no grade (PO rule, 24 Nov 2026). The Mängelkatalog was read on a subscription mirror, so it isn't linked. Not legal advice."
+  - id: S3
+    title: "BMW's parts catalogue (ETK), read on one mirror: a 'retrofit kit bi-xenon headlight', 63120302326, listed for Coupé and Convertible variants (T-032)"
+    type: ETK mirror (one mirror)
+    path: "t032-evidence/T-032-findings.md (row on 63120302326)"
+    confidence: MEDIUM
+    note: "MEDIUM: one mirror. What the kit contains, and what else it needs, isn't in our evidence."
+---
+
+Xenon headlights are one of the most wanted upgrades for a halogen E46, and one of the easiest to get wrong. The light itself is the smaller part. German rules ask for equipment around it, and BMW's German price lists never offer xenon without it. This is an explainer, as we read the rules; it isn't legal advice. Which headlight your E46 has now is in [How to tell which E46 headlight you have](/en/blog/e46-headlight-technology-spot-yours).
+
+## What BMW sold
+
+BMW's German price lists never offer xenon on its own. [S1, HIGH]
+- **September 2002, Sedan:** bi-xenon for low and high beam, option 522, at €750. Headlight washers, option 502, cost €250 on their own, and the list says they're included with xenon or the Top Comfort package.
+- **September 2004, Sedan:** xenon (522) at €790. Washers (502) at €260 on their own, included with xenon and the Edition Exclusive.
+
+So in these German lists, xenon always comes with headlight washers. [S1, HIGH] On the Coupé and Convertible, the adaptive headlights added more conditions; see [The Light package](/en/blog/e46-light-package-adaptive-headlights).
+
+## What German rules ask for
+
+The road-vehicle licensing regulation, the [StVZO, § 50 (10)](https://www.gesetze-im-internet.de/stvzo_2012/__50.html), says that motor vehicles whose high- and low-beam headlights use gas-discharge lamps, which is what xenon lamps are, must have: [S2]
+1. **automatic headlamp levelling**;
+2. **a headlamp cleaning system**;
+3. **a system that keeps the low beam on when the high beam is on.**
+
+As we read it, that's why BMW's lists bundle the washers with xenon: a car with xenon has to have them.
+
+The UN-ECE lighting regulation, R48, also deals with levelling and cleaning for high-output headlamps. We couldn't read its text for this article: UNECE's site refuses automated reading. So we rely on the German regulation, which is the one the HU applies.
+
+## What the HU checks
+
+The HU guideline's defect list, as our research read it, has rows that fit a xenon conversion directly: [S2]
+- **4.1.4 c:** light source and headlamp **not compatible**: a significant defect. As we read it, xenon bulbs in headlamps made for halogen are exactly this case.
+- **4.1.4 a:** headlamp, light colour or approval mark **not as prescribed**: a significant defect.
+- **4.1.5:** levelling, **where prescribed**, not working: a significant defect.
+- **4.1.6:** the headlamp cleaning system, **where prescribed**, not working or badly mounted: a minor or significant defect, and the row names gas-discharge headlamps.
+
+A significant defect means no new HU sticker until it's fixed.
+
+## What a proper conversion involves
+
+Put together, a halogen E46 that should end up with xenon the way the rules ask needs more than headlights:
+- **xenon headlights** made for xenon, not xenon bulbs in halogen units;
+- **automatic levelling,** since the rule asks for automatic, not manual;
+- **headlight washers,** the nozzles and the system behind them;
+- **switching that keeps the low beam on with the high beam,** as the rule's third point asks.
+
+BMW's catalogue, as read on one mirror, lists a "retrofit kit bi-xenon headlight", number 63120302326, for Coupé and Convertible variants. [S3, MEDIUM] What's in it and what else it needs isn't in our evidence; a BMW dealer can say.
+
+## The easier routes
+
+- **A car that already has xenon:** check that the washers and the levelling work. Those are the HU rows above.
+- **Buying used:** in BMW's German lists, xenon always came with headlight washers, so a car without washers is unlikely to have factory xenon. The reverse doesn't hold: washers were also sold on their own and in the Top Comfort package. [S1, HIGH]
+- **Staying with halogen:** the headlight unit that fits your car is in [Two dates decide every E46 headlight](/en/blog/e46-headlight-changeovers).
+
+[See which headlights fit your E46 in E46BUILD →](https://e46.zauberlabs.de/?section=headlights&from=blog)
+
+## Notes on the evidence
+
+**Confidence.** What BMW sold comes from its German price lists (HIGH, Germany only). The rules are the official texts themselves: StVZO § 50 (10), linked and read on 18 December 2026, and the HU defect list as our research read it on a subscription mirror (official texts, ungraded). The retrofit kit comes from one mirror of BMW's parts catalogue (MEDIUM). This explains how we read these texts; it's not legal advice, and the inspector at your HU decides.
+
+**Not established.** The exact wording of UN-ECE R48 on levelling and cleaning: we couldn't read it. What BMW's retrofit kit contains. Whether a given aftermarket xenon headlight is approved for the E46. Rules outside Germany.
+
+## What comes next
+
+Our E46 configurator is live: it shows which headlights fit your car and links to sellers where we've found one.
