@@ -23,6 +23,7 @@ export const metadata = { title: "Datenschutz — zauberlabs", robots: { index: 
  * BL-116: plus { from, place }, the page and the spot on it where the link was clicked.
  * BL-119: "visit_from" { from: "instagram", page } on the first page load from our Instagram links (lib/visit-from.ts); no storage.
  * T-415 (PO 2026-12-21): "screen" { band, dpr } once per visit (lib/screen-band.ts); no storage.
+ * T-415 (PO 2026-12-21), § 10: E46BUILD sends the same "screen" { band, dpr } event once per visit (e46build agent-3/T-415-screen-event); no storage.
  * BL-128 (PO-approved 2026-11-10): from= also pdf, reddit, email, whatsapp; §5 names all five sources, and since E46 T-285
  * (E46BUILD counts the same five) §10 too.
  * BL-097: three shop events (lib/shop-analytics.ts), described right after it: shop_add_to_cart { design, lang },
@@ -294,7 +295,9 @@ export default async function Datenschutz({ params }: { params: Promise<{ lang: 
         einer E-Mail oder WhatsApp) zu E46BUILD, übermitteln wir wie in Abschnitt 5 beim
         Laden der ersten Seite ein Ereignis nur mit dieser Herkunft und der aufgerufenen Seite (ohne Parameter); in deinem Browser wird dafür
         nichts gespeichert. Fehlt für einen Hinweistext von E46BUILD noch die deutsche Übersetzung, übermitteln wir ein Ereignis nur mit diesem
-        englischen Text. Darüber hinaus setzt E46BUILD keine Tracking- oder Analyse-Tools ein. Schriftarten werden lokal ausgeliefert; es findet
+        englischen Text. Einmal je Besuch übermitteln wir außerdem wie in Abschnitt 5 ein Ereignis, das nur die Breitenklasse deines Bildschirms
+        (z. B. Smartphone, Tablet oder Desktop) und seine Pixeldichte (1, 2 oder 3 und mehr) enthält, ohne genaue Maße; auch dafür wird in deinem
+        Browser nichts gespeichert. Darüber hinaus setzt E46BUILD keine Tracking- oder Analyse-Tools ein. Schriftarten werden lokal ausgeliefert; es findet
         keine Verbindung zu Google Fonts statt. Angebote im Konfigurator verlinken auf die Websites externer Händler; sobald du einem solchen Link
         folgst, gelten deren Datenschutzbestimmungen (Abschnitt 14).
       </p>
