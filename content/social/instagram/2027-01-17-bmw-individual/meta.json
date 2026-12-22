@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-17T18:00:00+01:00",
+  "status": "approved",
+  "title": "Sun 17 Jan · Single · \"BMW Individual.\" · BLOG (BL-162)",
+  "headline": "BMW Individual.",
+  "link": "blog/e46-bmw-individual",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "A dark slide listing BMW Individual options for the E46 with March 2004 prices: Individual Lackierung €1,700, every body; Walknappaleder €3,540, extended leather with seat heating; Alcantara €2,800, Sedan, Touring, Coupé; Special Edition Exclusive €700, surcharge on the Edition price."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| BMW Individual paint €1,700 for every body in every list we hold, with a 'BMW Individual' sill strip | blog `e46-bmw-individual` (S1, DE price lists) | HIGH |\n| Walknappa extended leather with seat heating €3,540, Individual Alcantara €2,800 (Sedan, Touring, Coupé), March 2004 | blog (S1) | HIGH |\n| Special Edition Exclusive €700 on the Edition price (March 2004, Sedan and Touring) | blog (S1) | HIGH |\n| Special Editions in stratusgrau, carbonschwarz and nachtblau metallic (2004–2006) | blog (S1) | HIGH |\n\nWording per the PO rules: scoped to \"the BMW German price lists we hold\"; colour names as BMW printed them in German (we hold no BMW English names for them); no causal claim. Picture: none, a type-only slide (no car, so no tag needed). Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
