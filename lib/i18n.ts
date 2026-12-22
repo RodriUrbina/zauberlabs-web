@@ -154,7 +154,7 @@ const en = {
     configurators: "Configurators",
     e46Soon: "E46BUILD — coming soon",
     next: ["Next: you decide", " → vote"], // BL-081: links to the What’s next block
-    studio: "Studio",
+    studio: "Labs", // PO 2026-12-21: the footer column heading ("change studio to labs"); shown uppercase
     about: "About",
     legal: "Legal",
     topics: "Popular topics", // BL-106
@@ -304,7 +304,7 @@ const de: Dict = {
     configurators: "Konfiguratoren",
     e46Soon: "E46BUILD – bald verfügbar",
     next: ["Als Nächstes: du entscheidest", " → abstimmen"],
-    studio: "Studio",
+    studio: "Labs", // PO 2026-12-21: the footer column heading ("change studio to labs"); shown uppercase
     about: "Über uns",
     legal: "Rechtliches",
     topics: "Beliebte Themen",

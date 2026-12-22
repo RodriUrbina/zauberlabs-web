@@ -29,3 +29,11 @@ describe("footer: Instagram link (BL-121)", () => {
     assert.equal((footer.match(/INSTAGRAM_URL/g) ?? []).length, 2, "imported and used once");
   });
 });
+
+describe("footer column heading (PO 2026-12-21)", () => {
+  test("'Studio' is now 'Labs' in EN and DE", async () => {
+    const { dictionaries } = await import("../lib/i18n");
+    assert.equal(dictionaries.en.footer.studio, "Labs");
+    assert.equal(dictionaries.de.footer.studio, "Labs");
+  });
+});
