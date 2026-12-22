@@ -1,0 +1,15 @@
+{
+  "publishAt": "2027-01-11T18:00:00+01:00",
+  "status": "approved",
+  "title": "Mon 11 Jan · Single · \"338, 768, 7MA.\" · BLOG (BL-159)",
+  "headline": "338, 768, 7MA.",
+  "link": "blog/e46-option-codes",
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "A dark slide listing eight BMW E46 option codes with BMW's German names: 338 Sportpaket M II, 768 Clubsport, 7MA Competition Paket, 972 Comfort Paket, 522 Xenon-Licht, 7RM Lichttechnik Paket, 982 Hardtop in Wagenfarbe, 2CA Sternspeiche 119."
+    }
+  ],
+  "factSources": "| Claim | Source | Confidence |\n|---|---|---|\n| 338 Sportpaket M II, 768 Clubsport, 7MA Competition Paket, 972 Comfort Paket, 522 Xenon-Licht, 7RM Lichttechnik Paket, 982 Hardtop in Wagenfarbe, 2CA Sternspeiche 119: names and codes as printed | blog `e46-option-codes` (S1, DE price lists 2002-05 to 2006-03) | HIGH |\n| Ellipsoidstyling 46: 286 in the 2002-05 and 2002-09 Sedan lists, 2AA from 2003-03 | blog (S1) | HIGH |\n| 25 codes in the article | count of the article's code rows (286/2AA counted as two) | n/a |\n\nWording per the PO rules: scoped to \"the BMW German price lists we hold\"; no causal claim. Picture: none, a type-only slide listing eight codes (no car, so no tag needed). Label INSIDER (single slide).",
+  "importedFrom": "rendered by the Writer with the 6 Nov slide template (e46build docs/social/instagram/render-drafts-p07-p13.mjs)"
+}
