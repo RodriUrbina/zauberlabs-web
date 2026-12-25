@@ -90,7 +90,7 @@ describe("home page (BL-053)", () => {
     const readme = fs.readFileSync(pub("/images/README.md"), "utf8");
     for (const lang of LOCALES) {
       const cats = dictionaries[lang].garage.cats;
-      assert.deepEqual(cats.map((c) => c.key), ["headlights", "wheels", "bumpers", "seats", "steering", "infotainment"], lang);
+      assert.deepEqual(cats.map((c) => c.key), ["headlights", "wheels", "bumpers", "seats", "trim", "steering", "infotainment", "accessories"], lang);
       for (const c of cats) {
         assert.ok(fs.existsSync(pub(c.img)), c.img);
         assert.ok(readme.includes(`\`${c.img.replace("/images/", "")}\``), `${c.img} in public/images/README.md`);
@@ -107,6 +107,8 @@ describe("home page (BL-053)", () => {
       seats: "/images/closer-look/e46-seat-stage-interior-leather.webp", // SEAT_STAGE_SRC, leather since T-247.1 (BL-112)
       steering: "/images/closer-look/e46-steering-stage-cockpit-m3.webp", // empty cockpit + M3 cut-out (BL-112)
       infotainment: "/images/closer-look/e46-infotainment-centre-stack.webp", // the PO's own centre-stack picture, 3:2 crop (BL-124)
+      trim: "/images/closer-look/e46-interior-trim-stage-4door-myrtle.webp", // E46BUILD's step 05 stage, Myrtle wood (PO 2026-12-25)
+      accessories: "/images/closer-look/e46-accessories-stage-harman-kardon.webp", // E46BUILD's step 08 close-up, the speaker in the door
     };
     for (const lang of LOCALES) for (const c of dictionaries[lang].garage.cats) assert.equal(c.img, onCar[c.key], `${lang} ${c.key}`);
     assert.deepEqual(fs.readdirSync(pub("/images/closer-look")).sort(), Object.values(onCar).map((p) => path.basename(p)).sort(), "no part-only pictures left");
@@ -122,11 +124,12 @@ describe("home page (BL-053)", () => {
   test("closer look: the CTA opens E46BUILD at the chosen tab's section (T-179), nofollow, same tab (configurator_click, no new data); tabs are accessible", () => {
     const page = fs.readFileSync(path.join(process.cwd(), "app", "[lang]", "page.tsx"), "utf8");
     const cl = fs.readFileSync(path.join(process.cwd(), "components", "CloserLook.tsx"), "utf8");
-    assert.match(page, /<CloserLook [^>]*hrefs=\{E46_LIVE \? t\.garage\.cats\.map\(\(c\) => e46SectionUrl\(c\.key, lang\)\) : null\}/);
+    assert.match(page, /<CloserLook [^>]*hrefs=\{E46_LIVE \? t\.garage\.cats\.map\(\(c\) => e46PartUrl\(c\.key, lang\)\) : null\}/);
     assert.match(cl, /href=\{hrefs\[on\]\}\s+rel="nofollow"/);
     // BL-083.1: every tab key is a T-179 section value (e46build start-body.ts START_SECTIONS), same in EN and DE.
-    assert.deepEqual([...E46_SECTIONS].sort(), ["bumpers", "headlights", "infotainment", "seats", "steering", "wheels"]);
-    for (const lang of LOCALES) for (const c of dictionaries[lang].garage.cats) assert.ok((E46_SECTIONS as readonly string[]).includes(c.key), `${lang} ${c.key}`);
+    assert.deepEqual([...E46_SECTIONS].sort(), ["accessories", "bumpers", "headlights", "infotainment", "seats", "steering", "wheels"]);
+    // Every tab key is a section value, except Interior trim: E46BUILD has no start slug for it yet, so it opens E46BUILD's start.
+    for (const lang of LOCALES) for (const c of dictionaries[lang].garage.cats.filter((c) => c.key !== "trim")) assert.ok((E46_SECTIONS as readonly string[]).includes(c.key), `${lang} ${c.key}`);
     assert.equal(e46SectionUrl("steering", "en"), "https://e46.zauberlabs.de/?section=steering");
     assert.ok(!/target=|track\(/.test(cl), "same tab, no extra tracking call");
     assert.match(cl, /role="tablist"/);
@@ -134,16 +137,17 @@ describe("home page (BL-053)", () => {
     assert.match(cl, /aria-selected=\{i === on\}/);
     assert.match(cl, /role="tabpanel"/);
   });
-  test("BL-100, BL-124: closer-look tabs in E46BUILD's order (Headlights, Wheels, Bumpers, Seats, Steering wheels, Infotainment); each tab links to its own section", async () => {
-    const { e46SectionUrl } = await import("../lib/i18n");
+  test("BL-100, BL-124, PO 2026-12-25: closer-look tabs in E46BUILD's step order (… Seats, Interior trim, Steering wheels, Infotainment, Accessories); each links to its own step where E46BUILD has a section for it", async () => {
+    const { e46SectionUrl, e46PartUrl } = await import("../lib/i18n");
     for (const lang of LOCALES) {
       const cats = dictionaries[lang].garage.cats;
-      assert.deepEqual(cats.map((c) => c.key), ["headlights", "wheels", "bumpers", "seats", "steering", "infotainment"], lang);
-      for (const c of cats) assert.equal(new URL(e46SectionUrl(c.key, lang)).searchParams.get("section"), c.key, `${lang} ${c.key}`);
+      assert.deepEqual(cats.map((c) => c.key), ["headlights", "wheels", "bumpers", "seats", "trim", "steering", "infotainment", "accessories"], lang);
+      for (const c of cats.filter((c) => c.key !== "trim")) assert.equal(new URL(e46PartUrl(c.key, lang)).searchParams.get("section"), c.key, `${lang} ${c.key}`);
+      assert.equal(e46PartUrl("trim", lang), lang === "de" ? "https://e46.zauberlabs.de/de" : "https://e46.zauberlabs.de", "trim: no start slug yet, the start page");
     }
-    assert.deepEqual(dictionaries.de.garage.cats.map((c) => c.label), ["Scheinwerfer", "Felgen", "Stoßstangen", "Sitze", "Lenkräder", "Infotainment"]);
+    assert.deepEqual(dictionaries.de.garage.cats.map((c) => c.label), ["Scheinwerfer", "Felgen", "Stoßstangen", "Sitze", "Interieurleisten", "Lenkräder", "Infotainment", "Zubehör"]);
     assert.equal(e46SectionUrl("infotainment", "de"), "https://e46.zauberlabs.de/de?section=infotainment", "E46BUILD T-278 startSlug");
-    assert.match(fs.readFileSync(path.join(process.cwd(), "app", "[lang]", "page.tsx"), "utf8"), /hrefs=\{E46_LIVE \? t\.garage\.cats\.map\(\(c\) => e46SectionUrl\(c\.key, lang\)\) : null\}/, "hrefs built per key, so they follow the order");
+    assert.match(fs.readFileSync(path.join(process.cwd(), "app", "[lang]", "page.tsx"), "utf8"), /hrefs=\{E46_LIVE \? t\.garage\.cats\.map\(\(c\) => e46PartUrl\(c\.key, lang\)\) : null\}/, "hrefs built per key, so they follow the order");
   });
 });
 
