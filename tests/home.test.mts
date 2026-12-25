@@ -127,9 +127,9 @@ describe("home page (BL-053)", () => {
     assert.match(page, /<CloserLook [^>]*hrefs=\{E46_LIVE \? t\.garage\.cats\.map\(\(c\) => e46PartUrl\(c\.key, lang\)\) : null\}/);
     assert.match(cl, /href=\{hrefs\[on\]\}\s+rel="nofollow"/);
     // BL-083.1: every tab key is a T-179 section value (e46build start-body.ts START_SECTIONS), same in EN and DE.
-    assert.deepEqual([...E46_SECTIONS].sort(), ["accessories", "bumpers", "headlights", "infotainment", "seats", "steering", "wheels"]);
-    // Every tab key is a section value, except Interior trim: E46BUILD has no start slug for it yet, so it opens E46BUILD's start.
-    for (const lang of LOCALES) for (const c of dictionaries[lang].garage.cats.filter((c) => c.key !== "trim")) assert.ok((E46_SECTIONS as readonly string[]).includes(c.key), `${lang} ${c.key}`);
+    assert.deepEqual([...E46_SECTIONS].sort(), ["accessories", "bumpers", "headlights", "infotainment", "seats", "steering", "trim", "wheels"]);
+    // Every tab key is a section value (Interior trim since E46 T-432's start slug "trim").
+    for (const lang of LOCALES) for (const c of dictionaries[lang].garage.cats) assert.ok((E46_SECTIONS as readonly string[]).includes(c.key), `${lang} ${c.key}`);
     assert.equal(e46SectionUrl("steering", "en"), "https://e46.zauberlabs.de/?section=steering");
     assert.ok(!/target=|track\(/.test(cl), "same tab, no extra tracking call");
     assert.match(cl, /role="tablist"/);
@@ -142,8 +142,8 @@ describe("home page (BL-053)", () => {
     for (const lang of LOCALES) {
       const cats = dictionaries[lang].garage.cats;
       assert.deepEqual(cats.map((c) => c.key), ["headlights", "wheels", "bumpers", "seats", "trim", "steering", "infotainment", "accessories"], lang);
-      for (const c of cats.filter((c) => c.key !== "trim")) assert.equal(new URL(e46PartUrl(c.key, lang)).searchParams.get("section"), c.key, `${lang} ${c.key}`);
-      assert.equal(e46PartUrl("trim", lang), lang === "de" ? "https://e46.zauberlabs.de/de" : "https://e46.zauberlabs.de", "trim: no start slug yet, the start page");
+      for (const c of cats) assert.equal(new URL(e46PartUrl(c.key, lang)).searchParams.get("section"), c.key, `${lang} ${c.key}`);
+      assert.equal(e46PartUrl("trim", lang), lang === "de" ? "https://e46.zauberlabs.de/de?section=trim" : "https://e46.zauberlabs.de/?section=trim", "trim: E46 T-432 start slug");
     }
     assert.deepEqual(dictionaries.de.garage.cats.map((c) => c.label), ["Scheinwerfer", "Felgen", "Stoßstangen", "Sitze", "Interieurleisten", "Lenkräder", "Infotainment", "Zubehör"]);
     assert.equal(e46SectionUrl("infotainment", "de"), "https://e46.zauberlabs.de/de?section=infotainment", "E46BUILD T-278 startSlug");

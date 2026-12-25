@@ -357,11 +357,11 @@ export const e46StartUrl = (start: string, lang: Locale) => `${e46Base(lang)}?st
  * BL-083.1: open E46BUILD at a section (E46BUILD T-179, contract in e46build apps/web/src/lib/start-body.ts): `/?section=<value>`;
  * without a body the owner picks the body first and then lands in that section. Unknown values are ignored by E46BUILD.
  */
-export const E46_SECTIONS = ["headlights", "wheels", "bumpers", "seats", "steering", "infotainment", "accessories"] as const; // BL-124: E46BUILD T-278 startSlug
+export const E46_SECTIONS = ["headlights", "wheels", "bumpers", "seats", "trim", "steering", "infotainment", "accessories"] as const; // BL-124: E46BUILD T-278 startSlug
 export const e46SectionUrl = (section: string, lang: Locale) => `${e46Base(lang)}?section=${encodeURIComponent(section)}`;
 /**
  * PO 2026-12-25: a "Take a closer look" part's link into E46BUILD — its step via ?section= when E46BUILD has a start slug for it
- * (E46_SECTIONS), else E46BUILD's start page (Interior trim has no start slug yet: categories.ts startSlug null, T-255 rule).
+ * (E46_SECTIONS), else E46BUILD's start page. Since E46 T-432 (web d07e0b0, promoted 2026-12-25) Interior trim has one: "trim".
  */
 export const e46PartUrl = (key: string, lang: Locale) => ((E46_SECTIONS as readonly string[]).includes(key) ? e46SectionUrl(key, lang) : e46Url(lang));
 // THE E46 SWITCH (PO decision 2026-10-02, BL-001): the configurator is not online yet, so every
