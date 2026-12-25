@@ -42,9 +42,12 @@ const en = {
       { key: "wheels", label: "Wheels", line: "BMW factory wheels, swapped onto an E46 seen from the side.", img: "/images/closer-look/e46-wheel-stage-side.webp", alt: "Front wheel of a silver E46, seen from the side" },
       { key: "bumpers", label: "Bumpers", line: "Standard, M package or M3 bumpers, front and rear, on your body style.", img: "/images/closer-look/e46-bumper-look-front-sedan-touring-m-package.webp", alt: "E46 sedan with the M package front bumper" },
       { key: "seats", label: "Seats", line: "Basic, sport or M3 seats, for your E46.", img: "/images/closer-look/e46-seat-stage-interior-leather.webp", alt: "E46 interior with black leather sport seats" },
+      // PO 2026-12-25: E46BUILD's new steps 05 Interior trim and 08 Accessories, in its step order; pictures are its own stages.
+      { key: "trim", label: "Interior trim", line: "BMW's factory finishes for your E46, from Graphite to Myrtle wood.", img: "/images/closer-look/e46-interior-trim-stage-4door-myrtle.webp", alt: "E46 interior with Myrtle wood trim on the dashboard and doors" },
       { key: "steering", label: "Steering wheels", line: "Standard, sport, M Sport or M3 steering wheels for your E46.", img: "/images/closer-look/e46-steering-stage-cockpit-m3.webp", alt: "E46 cockpit with an M3 steering wheel" },
       // BL-124 (PO 2026-11-09): E46BUILD's step 06 (T-278), with the PO's own picture of the E46 centre stack.
       { key: "infotainment", label: "Infotainment", line: "BMW factory radio and navigation, or a CarPlay screen made for the E46.", img: "/images/closer-look/e46-infotainment-centre-stack.webp", alt: "E46 centre stack with the BMW Business CD radio and the automatic climate control panel" },
+      { key: "accessories", label: "Accessories", line: "Harman Kardon sound, BMW Bluetooth and an AUX socket for your E46.", img: "/images/closer-look/e46-accessories-stage-harman-kardon.webp", alt: "Harman Kardon speaker in an E46 door panel" },
     ],
     pick: "Parts in E46BUILD", // accessible name of the category tab list
     // BL-109: the auto-play indicator under the panel ({part} = the part's label)
@@ -197,8 +200,10 @@ const de: Dict = {
       { key: "wheels", label: "Felgen", line: "BMW-Werksfelgen, direkt an einem E46 in der Seitenansicht.", img: "/images/closer-look/e46-wheel-stage-side.webp", alt: "Vorderrad eines silbernen E46 in der Seitenansicht" },
       { key: "bumpers", label: "Stoßstangen", line: "Serie, M-Paket oder M3, vorne und hinten, passend zu deiner Karosserie.", img: "/images/closer-look/e46-bumper-look-front-sedan-touring-m-package.webp", alt: "E46-Limousine mit M-Paket-Frontstoßstange" },
       { key: "seats", label: "Sitze", line: "Serie, Sport oder M3, für deinen E46.", img: "/images/closer-look/e46-seat-stage-interior-leather.webp", alt: "E46-Innenraum mit schwarzen Leder-Sportsitzen" },
+      { key: "trim", label: "Interieurleisten", line: "Die Werksausführungen von BMW für deinen E46, von Graphit bis Myrtenholz.", img: "/images/closer-look/e46-interior-trim-stage-4door-myrtle.webp", alt: "E46-Innenraum mit Myrtenholz-Leisten an Armaturenbrett und Türen" },
       { key: "steering", label: "Lenkräder", line: "Standard, Sport, M Sport oder M3 – Lenkräder für deinen E46.", img: "/images/closer-look/e46-steering-stage-cockpit-m3.webp", alt: "E46-Cockpit mit M3-Lenkrad" },
       { key: "infotainment", label: "Infotainment", line: "BMW-Radio und -Navigation ab Werk oder ein CarPlay-Display, gemacht für den E46.", img: "/images/closer-look/e46-infotainment-centre-stack.webp", alt: "E46-Mittelkonsole mit BMW-Business-CD-Radio und Bedienteil der Klimaautomatik" },
+      { key: "accessories", label: "Zubehör", line: "Harman-Kardon-Sound, BMW Bluetooth und eine AUX-Buchse für deinen E46.", img: "/images/closer-look/e46-accessories-stage-harman-kardon.webp", alt: "Harman-Kardon-Lautsprecher in einer E46-Türverkleidung" },
     ],
     pick: "Teile in E46BUILD",
     auto: { label: "Diashow der Teile", show: "{part} zeigen", pause: "Diashow anhalten", play: "Diashow abspielen" },
@@ -352,8 +357,13 @@ export const e46StartUrl = (start: string, lang: Locale) => `${e46Base(lang)}?st
  * BL-083.1: open E46BUILD at a section (E46BUILD T-179, contract in e46build apps/web/src/lib/start-body.ts): `/?section=<value>`;
  * without a body the owner picks the body first and then lands in that section. Unknown values are ignored by E46BUILD.
  */
-export const E46_SECTIONS = ["headlights", "wheels", "bumpers", "seats", "steering", "infotainment"] as const; // BL-124: E46BUILD T-278 startSlug
+export const E46_SECTIONS = ["headlights", "wheels", "bumpers", "seats", "steering", "infotainment", "accessories"] as const; // BL-124: E46BUILD T-278 startSlug
 export const e46SectionUrl = (section: string, lang: Locale) => `${e46Base(lang)}?section=${encodeURIComponent(section)}`;
+/**
+ * PO 2026-12-25: a "Take a closer look" part's link into E46BUILD — its step via ?section= when E46BUILD has a start slug for it
+ * (E46_SECTIONS), else E46BUILD's start page (Interior trim has no start slug yet: categories.ts startSlug null, T-255 rule).
+ */
+export const e46PartUrl = (key: string, lang: Locale) => ((E46_SECTIONS as readonly string[]).includes(key) ? e46SectionUrl(key, lang) : e46Url(lang));
 // THE E46 SWITCH (PO decision 2026-10-02, BL-001): the configurator is not online yet, so every
 // E46 button on the site and the article CTA show "coming soon" with no link.
 // Going live is a one-line change: set NEXT_PUBLIC_E46_LIVE=1 on Vercel (or flip the fallback to true).

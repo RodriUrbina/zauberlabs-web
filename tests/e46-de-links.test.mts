@@ -54,7 +54,7 @@ describe("German E46BUILD links (BL-105)", () => {
     assert.ok(!page.includes("E46_URL"), "no language-blind link left");
     assert.equal(page.match(/href=\{e46Url\(lang\)\}/g)?.length, 4, "header ×2, blog teaser, sticky bar (the garage button is gone, BL-114)");
     assert.match(read("components", "HomeHero.tsx"), /href=\{e46StartUrl\(b\.start, lang\)\}/, "the body pills (the garage tiles are gone, BL-114)");
-    assert.match(page, /e46SectionUrl\(c\.key, lang\)/);
+    assert.match(page, /e46PartUrl\(c\.key, lang\)/);
     for (const f of [["components", "HomeHero.tsx"], ["components", "SiteFooter.tsx"], ["components", "VoteCard.tsx"], ["components", "blog", "BlogHeader.tsx"]]) {
       assert.ok(!read(...f).includes("E46_URL"), f.join("/"));
     }
